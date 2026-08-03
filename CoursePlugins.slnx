@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/RevitPlugins/">
+    <Project Path="Lesson1/Lesson1.csproj" Id="8b909049-49b8-49da-b20e-d570011f0254" />
+    <Project Path="WallsIn/WallsIn.csproj" Id="563607c5-7897-4fe2-85c8-80f5af967d11" />
+  </Folder>
+  <Project Path="CoursePlaginsAPI.cs/CoursePlaginsAPI.cs.csproj" Id="f80f1e39-5253-43d4-917f-bc5a6e0a08ab" />
+  <Project Path="CoursePlugins/CoursePlugins.csproj" Id="ca21c8e7-f612-4665-869a-d1d9b1f6bcd8" />
+</Solution>
